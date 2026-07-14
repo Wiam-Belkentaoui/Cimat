@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Arabic:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+/* ========================================================
+   CIMAT DESIGN SYSTEM — Global Styles
+   ======================================================== */
+
+/* ─── CSS Variables ─────────────────────────────────────── */
+:root {
+  --color-primary: #F97316;
+  --color-primary-dark: #EA580C;
+  --color-primary-light: #FB923C;
+  --color-accent: #0EA5E9;
+  --color-accent-dark: #0284C7;
+  --color-success: #22C55E;
+  --color-warning: #EAB308;
+  --color-danger: #EF4444;
+  --color-info: #3B82F6;
+
+  /* Dark theme (default) */
+  --bg-base: #070C18;
+  --bg-surface: #0D1526;
+  --bg-elevated: #131F35;
+  --bg-card: #1A2844;
+  --bg-hover: #1F3358;
+  --border-subtle: rgba(255,255,255,0.06);
+  --border-default: rgba(255,255,255,0.12);
+  --border-strong: rgba(255,255,255,0.22);
+
+  --text-primary: #F0F4FF;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+
+  --glass-bg: rgba(13,21,38,0.72);
+  --glass-border: rgba(255,255,255,0.08);
+  --glass-blur: 16px;
+
+  --shadow-glow-primary: 0 0 30px rgba(249,115,22,0.25);
+  --shadow-glow-accent:  0 0 30px rgba(14,165,233,0.25);
+  --shadow-card:    0 4px 24px rgba(0,0,0,0.4);
+  --shadow-elevated: 0 8px 48px rgba(0,0,0,0.6);
+}
+
+[data-theme="light"] {
+  --bg-base: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-elevated: #F1F5F9;
+  --bg-card: #FFFFFF;
+  --bg-hover: #E2E8F0;
+  --border-subtle: rgba(0,0,0,0.04);
+  --border-default: rgba(0,0,0,0.10);
+  --border-strong: rgba(0,0,0,0.18);
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+  --glass-bg: rgba(255,255,255,0.72);
+  --glass-border: rgba(0,0,0,0.06);
+  --shadow-card: 0 4px 24px rgba(0,0,0,0.08);
+  --shadow-elevated: 0 8px 48px rgba(0,0,0,0.12);
+}
+
+[dir="rtl"] {
+  font-family: 'Noto Sans Arabic', 'Inter', sans-serif;
+}
+
+/* ─── Reset ─────────────────────────────────────────────── */
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+body {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: 'Inter', 'Noto Sans Arabic', sans-serif;
+  line-height: 1.6;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+h1,h2,h3,h4,h5,h6 {
+  font-family: 'Outfit', 'Noto Sans Arabic', sans-serif;
+  font-weight: 700; line-height: 1.2; letter-spacing: -0.02em;
+}
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: inherit; }
+input, textarea, select { font-family: inherit; }
+canvas { display: block; outline: none; }
+::selection { background: rgba(249,115,22,0.3); color: white; }
+
+/* ─── Scrollbar ─────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-surface); }
+::-webkit-scrollbar-thumb { background: var(--color-primary); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--color-primary-dark); }
+
+/* ─── Utility Classes ───────────────────────────────────── */
+.glass {
+  background: var(--glass-bg);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--glass-border);
+}
+
+.gradient-text-primary {
+  background: linear-gradient(135deg, #F97316, #FB923C, #FDBA74);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.gradient-text-accent {
+  background: linear-gradient(135deg, #0EA5E9, #38BDF8, #7DD3FC);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glow-primary { box-shadow: var(--shadow-glow-primary); }
+.glow-accent  { box-shadow: var(--shadow-glow-accent); }
+
+.card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; }
+.card-hover:hover { transform: translateY(-4px); box-shadow: var(--shadow-elevated); border-color: var(--border-strong); }
+
+.counter-value { font-family: 'Outfit', sans-serif; font-weight: 800; font-variant-numeric: tabular-nums; }
+
+/* ─── Animations ────────────────────────────────────────── */
+.animated-gradient {
+  background: linear-gradient(135deg, #070C18, #0D1526, #131F35, #0D1526);
+  background-size: 400% 400%;
+  animation: gradientShift 8s ease infinite;
+}
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.pulse-orange { animation: pulseOrange 2s cubic-bezier(0.4,0,0.6,1) infinite; }
+@keyframes pulseOrange {
+  0%,100% { box-shadow: 0 0 0 0 rgba(249,115,22,0.7); }
+  50%      { box-shadow: 0 0 0 8px rgba(249,115,22,0); }
+}
+
+.status-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.status-dot.online { background: var(--color-success); animation: pulseGreen 2s infinite; }
+@keyframes pulseGreen {
+  0%,100% { box-shadow: 0 0 0 0 rgba(34,197,94,0.7); }
+  50%     { box-shadow: 0 0 0 6px rgba(34,197,94,0); }
+}
+
+/* ─── Badge ─────────────────────────────────────────────── */
+.badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  padding: 3px 10px; border-radius: 999px;
+  font-size: 0.72rem; font-weight: 600; font-family: 'Outfit', sans-serif;
+}
+.badge-success { background: rgba(34,197,94,0.12);  color: #22C55E; border: 1px solid rgba(34,197,94,0.2); }
+.badge-warning { background: rgba(234,179,8,0.12);  color: #EAB308; border: 1px solid rgba(234,179,8,0.2); }
+.badge-danger  { background: rgba(239,68,68,0.12);  color: #EF4444; border: 1px solid rgba(239,68,68,0.2); }
+.badge-info    { background: rgba(14,165,233,0.12); color: #0EA5E9; border: 1px solid rgba(14,165,233,0.2); }
+.badge-primary { background: rgba(249,115,22,0.12); color: #F97316; border: 1px solid rgba(249,115,22,0.2); }
+.badge-muted   { background: rgba(100,116,139,0.12);color: #94A3B8; border: 1px solid rgba(100,116,139,0.2); }
+
+/* ─── Input Base ────────────────────────────────────────── */
+.input-base {
+  width: 100%; background: var(--bg-elevated);
+  border: 1px solid var(--border-default); border-radius: 10px;
+  padding: 10px 14px; color: var(--text-primary);
+  font-size: 0.875rem; transition: border-color 0.2s, box-shadow 0.2s; outline: none;
+}
+.input-base:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(249,115,22,0.12);
+}
+.input-base::placeholder { color: var(--text-muted); }
+
+/* ─── Chatbot ───────────────────────────────────────────── */
+.chatbot-bubble { position: fixed; bottom: 24px; right: 24px; z-index: 9999; }
+[dir="rtl"] .chatbot-bubble { right: auto; left: 24px; }
+
+/* ─── Slot status colors ─────────────────────────────────── */
+.slot-confirmed { color: #22C55E; }
+.slot-present   { color: #0EA5E9; }
+.slot-loading   { color: #F97316; }
+.slot-done      { color: #6366F1; }
+.slot-noshow    { color: #EF4444; }
+.slot-cancelled { color: #64748B; }
+
+/* ─── Data table ────────────────────────────────────────── */
+.data-table { width: 100%; border-collapse: separate; border-spacing: 0 4px; }
+.data-table th {
+  font-family: 'Outfit', sans-serif; font-size: 0.72rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--text-muted); padding: 12px 16px;
+}
+.data-table td { padding: 14px 16px; background: var(--bg-elevated); border-bottom: 1px solid var(--border-subtle); transition: background 0.2s; }
+.data-table tr:hover td { background: var(--bg-hover); }
+
+/* ─── Float animation (hero stat cards) ─────────────────── */
+@keyframes float {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ─── Card hover text color transitions ─────────────────── */
+.group:hover .group-hover\:text-orange-500 { color: #F97316; }
+.group:hover .group-hover\:text-teal-500   { color: #14B8A6; }
+.group:hover .group-hover\:text-indigo-500 { color: #6366F1; }
+.group:hover .group-hover\:scale-110       { transform: scale(1.1); }
+.group:hover .group-hover\:border-orange-400\/50 { border-color: rgba(251,146,60,0.5); }
+.group:hover .group-hover\:border-teal-400\/50   { border-color: rgba(45,212,191,0.5); }
+.group:hover .group-hover\:border-indigo-400\/50 { border-color: rgba(129,140,248,0.5); }
+.group:hover .group-hover\:opacity-100     { opacity: 1; }
+.group:hover .group-hover\:scale-105       { transform: scale(1.05); }
+
+
+

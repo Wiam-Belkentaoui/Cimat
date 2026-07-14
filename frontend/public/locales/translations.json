@@ -1,0 +1,430 @@
+{
+  "fr": {
+    "nav": {
+      "products": "Produits",
+      "safety": "Sécurité",
+      "hours": "Horaires",
+      "location": "Localisation",
+      "contact": "Nous Contacter",
+      "login": "Espace Transporteur",
+      "admin": "Administration"
+    },
+    "hero": {
+      "badge": "Statut Usine : Ouvert & Opérationnel",
+      "title": "Ciments de",
+      "titleHighlight": "l'Atlas",
+      "subtitle": "La plateforme logistique industrielle de CIMAT El Ksiba — gestion intelligente des flux de camions, réservation de créneaux en temps réel, et contrôle qualité béton.",
+      "cta_portal": "Accéder au Portail",
+      "cta_slots": "Réserver un Créneau",
+      "daily_output": "Production Journalière",
+      "reliability": "Taux de Fiabilité",
+      "trucks_today": "Camions Aujourd'hui"
+    },
+    "products": {
+      "title": "Nos Produits",
+      "subtitle": "Ciments de performance industrielle, formulés pour les applications les plus exigeantes.",
+      "download_spec": "Fiche Technique PDF",
+      "cpj35": {
+        "name": "CPJ 35",
+        "desc": "Ciment Portland Composé, idéal pour la maçonnerie courante, enduits et travaux de béton courant.",
+        "strength": "35 MPa",
+        "setting": "45 min",
+        "flow": "Normal",
+        "heat": "Modérée"
+      },
+      "cpj45": {
+        "name": "CPJ 45",
+        "desc": "Haute résistance pour béton armé, grandes infrastructures et applications structurelles critiques.",
+        "strength": "45 MPa",
+        "setting": "40 min",
+        "flow": "Haute",
+        "heat": "Élevée"
+      },
+      "cpj45pm": {
+        "name": "CPJ 45 PM",
+        "desc": "Résistant aux sulfates, spécialement formulé pour les environnements agressifs et milieux marins.",
+        "strength": "45 MPa",
+        "setting": "42 min",
+        "flow": "Haute",
+        "heat": "Faible"
+      }
+    },
+    "schedule": {
+      "title": "Horaires Ponts-Bascules",
+      "subtitle": "Planifiez vos livraisons en fonction de nos créneaux disponibles.",
+      "monday_friday": "Lundi — Vendredi",
+      "saturday": "Samedi",
+      "sunday": "Dimanche",
+      "holidays": "Jours Fériés",
+      "closed": "Fermé",
+      "operations": "Opérations Standards",
+      "reduced": "Capacité Réduite",
+      "maintenance_only": "Maintenance Uniquement",
+      "current_wait": "Temps d'attente actuel",
+      "minutes": "minutes",
+      "capacity_full": "Capacité maximale atteinte"
+    },
+    "hse": {
+      "title": "Consignes de Sécurité HSE",
+      "subtitle": "Protocole Strict Obligatoire — Tolérance Zéro",
+      "rule1": "EPI Obligatoire",
+      "rule1_desc": "Casque, gilet, chaussures de sécurité et lunettes de protection en toutes circonstances.",
+      "rule2": "Zone Limitée",
+      "rule2_desc": "Accès interdit sans autorisation. Respectez les panneaux de signalisation.",
+      "rule3": "Zone de Danger",
+      "rule3_desc": "Zones balisées en rouge strictement interdites au personnel non autorisé."
+    },
+    "contact": {
+      "title": "Point d'Entrée Stratégique",
+      "subtitle": "Situé au cœur de la région, notre usine est directement accessible depuis l'autoroute A8.",
+      "guardpost": "Poste de Garde",
+      "logistics": "Logistique & Réservations",
+      "whatsapp": "WhatsApp Logistique",
+      "address": "Route P2518, Zone Industrielle, El Ksiba, Beni Mellal-Khénifra",
+      "directions": "Obtenir l'Itinéraire",
+      "emergency": "Urgence 24/7"
+    },
+    "chatbot": {
+      "title": "Assistant CIMAT",
+      "subtitle": "Support Logistique IA",
+      "placeholder": "Écrivez votre message...",
+      "welcome": "Bonjour ! Je suis l'assistant logistique de CIMAT El Ksiba. Comment puis-je vous aider ?",
+      "select_profile": "Quel est votre profil ?",
+      "driver": "Chauffeur Ciment",
+      "supplier": "Fournisseur Matière",
+      "maintenance": "Prestataire Maintenance",
+      "hse_emergency": "Urgence HSE",
+      "language": "Langue"
+    },
+    "footer": {
+      "tagline": "Excellence industrielle au service de l'infrastructure marocaine.",
+      "legal": "Mentions Légales",
+      "privacy": "Politique de Confidentialité",
+      "copyright": "© 2024 CIMAT El Ksiba. Industrial Excellence Standards.",
+      "operational_safety": "Sécurité Opérationnelle",
+      "global_support": "Support Logistique",
+      "system_status": "État du Système"
+    }
+  },
+  "en": {
+    "nav": {
+      "products": "Products",
+      "safety": "Safety",
+      "hours": "Hours",
+      "location": "Location",
+      "contact": "Contact Us",
+      "login": "Carrier Portal",
+      "admin": "Administration"
+    },
+    "hero": {
+      "badge": "Factory Status: Open & Operational",
+      "title": "Ciments de",
+      "titleHighlight": "l'Atlas",
+      "subtitle": "CIMAT El Ksiba's industrial logistics platform — intelligent truck flow management, real-time slot booking, and concrete quality control.",
+      "cta_portal": "Access Portal",
+      "cta_slots": "Book a Slot",
+      "daily_output": "Daily Output",
+      "reliability": "Reliability Rate",
+      "trucks_today": "Trucks Today"
+    },
+    "products": {
+      "title": "Our Products",
+      "subtitle": "Industrial performance cements, formulated for the most demanding applications.",
+      "download_spec": "Technical Data Sheet PDF",
+      "cpj35": {
+        "name": "CPJ 35",
+        "desc": "Composite Portland Cement, ideal for standard masonry, plasters and ordinary concrete work.",
+        "strength": "35 MPa",
+        "setting": "45 min",
+        "flow": "Normal",
+        "heat": "Moderate"
+      },
+      "cpj45": {
+        "name": "CPJ 45",
+        "desc": "High strength for reinforced concrete, large infrastructure and critical structural applications.",
+        "strength": "45 MPa",
+        "setting": "40 min",
+        "flow": "High",
+        "heat": "Elevated"
+      },
+      "cpj45pm": {
+        "name": "CPJ 45 PM",
+        "desc": "Sulfate-resistant, specially formulated for aggressive environments and marine applications.",
+        "strength": "45 MPa",
+        "setting": "42 min",
+        "flow": "High",
+        "heat": "Low"
+      }
+    },
+    "schedule": {
+      "title": "Weighbridge Schedule",
+      "subtitle": "Plan your deliveries according to our available time slots.",
+      "monday_friday": "Monday — Friday",
+      "saturday": "Saturday",
+      "sunday": "Sunday",
+      "holidays": "Public Holidays",
+      "closed": "Closed",
+      "operations": "Standard Operations",
+      "reduced": "Reduced Capacity",
+      "maintenance_only": "Maintenance Only",
+      "current_wait": "Current wait time",
+      "minutes": "minutes",
+      "capacity_full": "Maximum capacity reached"
+    },
+    "hse": {
+      "title": "HSE Safety Guidelines",
+      "subtitle": "Strict Mandatory Protocol — Zero Tolerance",
+      "rule1": "Mandatory PPE",
+      "rule1_desc": "Helmet, vest, safety shoes and protective goggles at all times.",
+      "rule2": "Restricted Zone",
+      "rule2_desc": "Access prohibited without authorization. Respect all signage.",
+      "rule3": "Danger Zone",
+      "rule3_desc": "Red-marked areas strictly prohibited to unauthorized personnel."
+    },
+    "contact": {
+      "title": "Strategic Gateway",
+      "subtitle": "Located at the heart of the region, our factory is directly accessible from highway A8.",
+      "guardpost": "Guard Post",
+      "logistics": "Logistics & Reservations",
+      "whatsapp": "WhatsApp Logistics",
+      "address": "Route P2518, Industrial Zone, El Ksiba, Beni Mellal-Khénifra",
+      "directions": "Get Directions",
+      "emergency": "24/7 Emergency"
+    },
+    "chatbot": {
+      "title": "CIMAT Assistant",
+      "subtitle": "AI Logistics Support",
+      "placeholder": "Write your message...",
+      "welcome": "Hello! I'm the CIMAT El Ksiba logistics assistant. How can I help you?",
+      "select_profile": "What is your profile?",
+      "driver": "Cement Driver",
+      "supplier": "Raw Material Supplier",
+      "maintenance": "Maintenance Provider",
+      "hse_emergency": "HSE Emergency",
+      "language": "Language"
+    },
+    "footer": {
+      "tagline": "Industrial excellence serving Moroccan infrastructure.",
+      "legal": "Legal Notice",
+      "privacy": "Privacy Policy",
+      "copyright": "© 2024 CIMAT El Ksiba. Industrial Excellence Standards.",
+      "operational_safety": "Operational Safety",
+      "global_support": "Logistics Support",
+      "system_status": "System Status"
+    }
+  },
+  "ar": {
+    "nav": {
+      "products": "المنتجات",
+      "safety": "السلامة",
+      "hours": "أوقات العمل",
+      "location": "الموقع",
+      "contact": "اتصل بنا",
+      "login": "بوابة الناقل",
+      "admin": "الإدارة"
+    },
+    "hero": {
+      "badge": "حالة المصنع: مفتوح وعامل",
+      "title": "أسمنت",
+      "titleHighlight": "الأطلس",
+      "subtitle": "منصة اللوجستيات الصناعية لـ CIMAT الكسيبة — إدارة ذكية لحركة الشاحنات وحجز المواعيد في الوقت الفعلي.",
+      "cta_portal": "الدخول للبوابة",
+      "cta_slots": "حجز موعد",
+      "daily_output": "الإنتاج اليومي",
+      "reliability": "معدل الموثوقية",
+      "trucks_today": "شاحنات اليوم"
+    },
+    "products": {
+      "title": "منتجاتنا",
+      "subtitle": "أسمنت عالي الأداء الصناعي، مُصنَّع للتطبيقات الأكثر تطلباً.",
+      "download_spec": "الورقة التقنية PDF",
+      "cpj35": {
+        "name": "CPJ 35",
+        "desc": "أسمنت بورتلاند المركب، مثالي للبناء العادي والمونة وأعمال الخرسانة.",
+        "strength": "35 ميجاباسكال",
+        "setting": "45 دقيقة",
+        "flow": "عادي",
+        "heat": "معتدل"
+      },
+      "cpj45": {
+        "name": "CPJ 45",
+        "desc": "مقاومة عالية للخرسانة المسلحة والبنية التحتية الكبرى.",
+        "strength": "45 ميجاباسكال",
+        "setting": "40 دقيقة",
+        "flow": "عالي",
+        "heat": "مرتفع"
+      },
+      "cpj45pm": {
+        "name": "CPJ 45 PM",
+        "desc": "مقاوم للكبريتات، مُصنَّع خصيصاً للبيئات العدوانية والتطبيقات البحرية.",
+        "strength": "45 ميجاباسكال",
+        "setting": "42 دقيقة",
+        "flow": "عالي",
+        "heat": "منخفض"
+      }
+    },
+    "schedule": {
+      "title": "جدول موازين الشاحنات",
+      "subtitle": "خطط لتسليماتك وفق المواعيد المتاحة.",
+      "monday_friday": "الاثنين — الجمعة",
+      "saturday": "السبت",
+      "sunday": "الأحد",
+      "holidays": "الأعياد الرسمية",
+      "closed": "مغلق",
+      "operations": "العمليات المعيارية",
+      "reduced": "طاقة محدودة",
+      "maintenance_only": "الصيانة فقط",
+      "current_wait": "وقت الانتظار الحالي",
+      "minutes": "دقيقة",
+      "capacity_full": "تم الوصول للطاقة القصوى"
+    },
+    "hse": {
+      "title": "إرشادات السلامة HSE",
+      "subtitle": "بروتوكول صارم — سياسة التسامح الصفري",
+      "rule1": "معدات الوقاية الإلزامية",
+      "rule1_desc": "الخوذة والسترة والأحذية الواقية والنظارات في جميع الأوقات.",
+      "rule2": "المنطقة المقيدة",
+      "rule2_desc": "الدخول ممنوع بدون تصريح. احترم اللافتات.",
+      "rule3": "منطقة الخطر",
+      "rule3_desc": "المناطق المحددة باللون الأحمر محظورة للأفراد غير المصرح لهم."
+    },
+    "contact": {
+      "title": "البوابة الاستراتيجية",
+      "subtitle": "يقع مصنعنا في قلب المنطقة، ويمكن الوصول إليه مباشرة من الطريق السريع A8.",
+      "guardpost": "مركز الحراسة",
+      "logistics": "اللوجستيات والحجوزات",
+      "whatsapp": "واتساب اللوجستيات",
+      "address": "طريق P2518، المنطقة الصناعية، الكسيبة، بني ملال-خنيفرة",
+      "directions": "الحصول على الاتجاهات",
+      "emergency": "طوارئ 24/7"
+    },
+    "chatbot": {
+      "title": "مساعد CIMAT",
+      "subtitle": "دعم اللوجستيات الذكي",
+      "placeholder": "اكتب رسالتك...",
+      "welcome": "مرحباً! أنا مساعد لوجستيات CIMAT الكسيبة. كيف يمكنني مساعدتك؟",
+      "select_profile": "ما هو ملفك الشخصي؟",
+      "driver": "سائق الإسمنت",
+      "supplier": "مورد المواد الخام",
+      "maintenance": "مزود الصيانة",
+      "hse_emergency": "طوارئ HSE",
+      "language": "اللغة"
+    },
+    "footer": {
+      "tagline": "التميز الصناعي في خدمة البنية التحتية المغربية.",
+      "legal": "الإشعار القانوني",
+      "privacy": "سياسة الخصوصية",
+      "copyright": "© 2024 CIMAT الكسيبة. معايير التميز الصناعي.",
+      "operational_safety": "السلامة التشغيلية",
+      "global_support": "دعم اللوجستيات",
+      "system_status": "حالة النظام"
+    }
+  },
+  "es": {
+    "nav": {
+      "products": "Productos",
+      "safety": "Seguridad",
+      "hours": "Horarios",
+      "location": "Ubicación",
+      "contact": "Contáctenos",
+      "login": "Portal Transportista",
+      "admin": "Administración"
+    },
+    "hero": {
+      "badge": "Estado de Fábrica: Abierto y Operativo",
+      "title": "Cementos del",
+      "titleHighlight": "Atlas",
+      "subtitle": "La plataforma logística industrial de CIMAT El Ksiba — gestión inteligente de flujos de camiones, reserva de turnos en tiempo real y control de calidad del concreto.",
+      "cta_portal": "Acceder al Portal",
+      "cta_slots": "Reservar un Turno",
+      "daily_output": "Producción Diaria",
+      "reliability": "Tasa de Fiabilidad",
+      "trucks_today": "Camiones Hoy"
+    },
+    "products": {
+      "title": "Nuestros Productos",
+      "subtitle": "Cementos de rendimiento industrial, formulados para las aplicaciones más exigentes.",
+      "download_spec": "Ficha Técnica PDF",
+      "cpj35": {
+        "name": "CPJ 35",
+        "desc": "Cemento Portland Compuesto, ideal para mampostería estándar, enlucidos y trabajos de hormigón ordinario.",
+        "strength": "35 MPa",
+        "setting": "45 min",
+        "flow": "Normal",
+        "heat": "Moderado"
+      },
+      "cpj45": {
+        "name": "CPJ 45",
+        "desc": "Alta resistencia para hormigón armado, grandes infraestructuras y aplicaciones estructurales críticas.",
+        "strength": "45 MPa",
+        "setting": "40 min",
+        "flow": "Alto",
+        "heat": "Elevado"
+      },
+      "cpj45pm": {
+        "name": "CPJ 45 PM",
+        "desc": "Resistente a los sulfatos, especialmente formulado para entornos agresivos y aplicaciones marinas.",
+        "strength": "45 MPa",
+        "setting": "42 min",
+        "flow": "Alto",
+        "heat": "Bajo"
+      }
+    },
+    "schedule": {
+      "title": "Horario de Básculas",
+      "subtitle": "Planifique sus entregas según nuestros turnos disponibles.",
+      "monday_friday": "Lunes — Viernes",
+      "saturday": "Sábado",
+      "sunday": "Domingo",
+      "holidays": "Días Festivos",
+      "closed": "Cerrado",
+      "operations": "Operaciones Estándar",
+      "reduced": "Capacidad Reducida",
+      "maintenance_only": "Solo Mantenimiento",
+      "current_wait": "Tiempo de espera actual",
+      "minutes": "minutos",
+      "capacity_full": "Capacidad máxima alcanzada"
+    },
+    "hse": {
+      "title": "Pautas de Seguridad HSE",
+      "subtitle": "Protocolo Estricto Obligatorio — Tolerancia Cero",
+      "rule1": "EPP Obligatorio",
+      "rule1_desc": "Casco, chaleco, calzado de seguridad y gafas protectoras en todo momento.",
+      "rule2": "Zona Restringida",
+      "rule2_desc": "Acceso prohibido sin autorización. Respete la señalización.",
+      "rule3": "Zona de Peligro",
+      "rule3_desc": "Zonas marcadas en rojo estrictamente prohibidas para personal no autorizado."
+    },
+    "contact": {
+      "title": "Puerta de Entrada Estratégica",
+      "subtitle": "Ubicada en el corazón de la región, nuestra fábrica es directamente accesible desde la autopista A8.",
+      "guardpost": "Puesto de Guardia",
+      "logistics": "Logística y Reservas",
+      "whatsapp": "WhatsApp Logística",
+      "address": "Ruta P2518, Zona Industrial, El Ksiba, Beni Mellal-Khénifra",
+      "directions": "Obtener Indicaciones",
+      "emergency": "Emergencia 24/7"
+    },
+    "chatbot": {
+      "title": "Asistente CIMAT",
+      "subtitle": "Soporte Logístico IA",
+      "placeholder": "Escriba su mensaje...",
+      "welcome": "¡Hola! Soy el asistente logístico de CIMAT El Ksiba. ¿Cómo puedo ayudarle?",
+      "select_profile": "¿Cuál es su perfil?",
+      "driver": "Conductor de Cemento",
+      "supplier": "Proveedor de Materias",
+      "maintenance": "Proveedor de Mantenimiento",
+      "hse_emergency": "Emergencia HSE",
+      "language": "Idioma"
+    },
+    "footer": {
+      "tagline": "Excelencia industrial al servicio de la infraestructura marroquí.",
+      "legal": "Aviso Legal",
+      "privacy": "Política de Privacidad",
+      "copyright": "© 2024 CIMAT El Ksiba. Estándares de Excelencia Industrial.",
+      "operational_safety": "Seguridad Operacional",
+      "global_support": "Soporte Logístico",
+      "system_status": "Estado del Sistema"
+    }
+  }
+}
